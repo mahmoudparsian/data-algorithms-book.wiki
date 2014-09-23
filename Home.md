@@ -4,6 +4,8 @@ In this wiki, I will provide (SOON!) instructions (as BASH scripts) for building
 
 All solutions (using Spark and Hadoop) in Data Algorithms book has been provided in Java. But I have a good news for python programmers: Kashif Rasul (https://github.com/kashif) has graciously volunteered to provide solutions in Python programming language. 
 
+````
 best regards,
 Mahmoud Parsian
 mahmoud.parsian@yahoo.com
+````
