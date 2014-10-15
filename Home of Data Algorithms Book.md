@@ -1,4 +1,4 @@
-Welcome to the [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
+Welcome to the Home of the [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
 In this wiki, I will provide (SOON!) instructions (as BASH scripts) for building and running sample codes in Data Algorithms book.
 
