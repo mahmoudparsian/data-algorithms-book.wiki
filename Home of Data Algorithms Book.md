@@ -4,6 +4,10 @@ Welcome to the Home of [Data Algorithms book](http://shop.oreilly.com/product/06
 
 All solutions (using Spark and Hadoop) in Data Algorithms book has been provided in Java. But I have a good news for Python programmers: [Kashif Rasul](https://github.com/kashif) has graciously volunteered to provide [solutions in Python](https://github.com/mahmoudparsian/data-algorithms-book/tree/master/src/python) programming language. 
 
+My goal is to provide at least two solutions for each chapter:
+* MapReduce/Hadoop Solution
+* Spark Solution (in Java, Spark, Python, ...)
+
 ````
 best regards,
 Mahmoud Parsian
