@@ -6,7 +6,7 @@ All solutions (using Spark and Hadoop) in Data Algorithms book has been provided
 
 My goal is to provide at least two solutions for each chapter:
 * MapReduce/Hadoop Solution
-* Spark Solution (in Java, Spark, Python, ...)
+* Spark Solution (in Java, Scala, Python, ...)
 
 ````
 best regards,
