@@ -1,4 +1,4 @@
-Welcome to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
+# Welcome to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
@@ -8,7 +8,7 @@ My goal is to provide at least two solutions for each chapter:
 * MapReduce/Hadoop Solution
 * Spark Solution (in Java, Scala, Python, ...)
 
-Another goal is to provide Spark solutions in Java 8 (using Lambda Expressions).
+Another goal is to provide compact Spark solutions in Java 8 (using Lambda Expressions).
 
 If you want to post a solution to any chapter, please let me know, thanks.
 
