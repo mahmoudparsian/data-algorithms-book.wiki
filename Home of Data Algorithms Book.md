@@ -8,6 +8,8 @@ My goal is to provide at least two solutions for each chapter:
 * MapReduce/Hadoop Solution
 * Spark Solution (in Java, Scala, Python, ...)
 
+Another goal is to provide Spark solutions in Java 8 (using Lambda Expressions).
+
 If you want to post a solution to any chapter, please let me know, thanks.
 
 ````
