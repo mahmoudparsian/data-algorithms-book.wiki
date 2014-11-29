@@ -13,8 +13,8 @@ Another goal is to provide compact Spark solutions in Java 8 (using Lambda Expre
 ## My next immediate goal is to separate solutions for MapReduce/Hadoop and Spark.
 I will change package structure as (if you have suggestions/comments, please let me know):
 ````
-org.dataalgorithms.<chapter>.spark
-org.dataalgorithms.<chapter>.mapreduce
+org.dataalgorithms.<chapter-number>.spark
+org.dataalgorithms.<chapter-number>.mapreduce
 ````  
 
 If you want to post a solution to any chapter, please let me know.
