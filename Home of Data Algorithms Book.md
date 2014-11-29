@@ -10,9 +10,17 @@ My goal is to provide at least two solutions for each chapter:
 
 Another goal is to provide compact Spark solutions in Java 8 (using Lambda Expressions).
 
-If you want to post a solution to any chapter, please let me know, thanks.
+## My next immediate goal is to separate solutions for MapReduce/Hadoop and Spark.
+I will change package structure as (if you have suggestions/comments, please let me know):
+````
+org.dataalgorithms.<chapter>.spark
+org.dataalgorithms.<chapter>.mapreduce
+````  
+
+If you want to post a solution to any chapter, please let me know.
 
 ````
+Thanks,
 best regards,
 Mahmoud Parsian
 mahmoud.parsian@yahoo.com
