@@ -2,22 +2,26 @@
 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
+## Introduction
 All solutions (using Spark and Hadoop) in Data Algorithms book has been provided in Java. But I have a good news for Python programmers: [Kashif Rasul](https://github.com/kashif) has graciously volunteered to provide [solutions in Python](https://github.com/mahmoudparsian/data-algorithms-book/tree/master/src/python) programming language. 
 
-My goal is to provide at least two solutions for each chapter:
+## Immediate Goal
+My immediate goal is to provide at least two solutions for each chapter:
 * MapReduce/Hadoop Solution
 * Spark Solution (in Java, Scala, Python, ...)
 
 Another goal is to provide compact Spark solutions in Java 8 (using Lambda Expressions).
 
-## My next immediate goal is to separate solutions for MapReduce/Hadoop and Spark.
+## Reorganization
+My next immediate goal is to separate solutions for MapReduce/Hadoop and Spark.
 I will change package structure as (if you have suggestions/comments, please let me know):
 ````
 org.dataalgorithms.<chapter-number>.spark
 org.dataalgorithms.<chapter-number>.mapreduce
 ````  
 
-If you want to post a solution to any chapter, please let me know.
+## Posting New Content/Solution
+If you want to post a solution to any chapter, please let me know and full credit will be given to you.
 
 ````
 Thanks,
