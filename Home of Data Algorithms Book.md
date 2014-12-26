@@ -1,5 +1,5 @@
-Welcome to the Home of 
-# [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
+# Welcome! 
+to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
