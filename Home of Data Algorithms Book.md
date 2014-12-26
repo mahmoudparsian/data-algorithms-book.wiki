@@ -1,4 +1,4 @@
-# Welcome! 
+## Welcome! 
 to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
@@ -21,7 +21,7 @@ org.dataalgorithms.<chapter-number>.spark
 org.dataalgorithms.<chapter-number>.mapreduce
 ````  
 
-## Posting New Content/Solution
+## Posting New Content/Solution/Contribution
 If you want to post a solution to any chapter, please let me know and full credit will be given to you.
 
 ````
