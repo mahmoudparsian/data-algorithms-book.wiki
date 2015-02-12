@@ -3,6 +3,11 @@ to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033
 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
+## Autor Book Signing
+ 
+Author book signings for ("Data Algorithms") will be held in the O'Reilly booth on Thursday, Feb. 19, 2015.
+Complimentary copies of books will be provided for the first 25 attendees.
+ 
 ## Introduction
 All solutions (using Spark and Hadoop) in Data Algorithms book has been provided in Java. But I have a good news for Python programmers: [Kashif Rasul](https://github.com/kashif) has graciously volunteered to provide [solutions in Python](https://github.com/mahmoudparsian/data-algorithms-book/tree/master/src/python) programming language. 
 
