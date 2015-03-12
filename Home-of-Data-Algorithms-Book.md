@@ -1,4 +1,4 @@
-![Data Algorithms](https://github.com/mahmoudparsian/data-algorithms-book/blob/master/misc/data_algorithms_image_small.jpg)(http://shop.oreilly.com/product/0636920033950.do) 
+![Data Algorithms](https://github.com/mahmoudparsian/data-algorithms-book/blob/master/misc/data_algorithms_image_small.jpg)
 ## Welcome! 
 to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
