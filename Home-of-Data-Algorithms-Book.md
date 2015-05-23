@@ -5,8 +5,7 @@ to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
 ## Webcast 
-[All-vs-All: Correlation Using Spark/Hadoop
-](http://www.oreilly.com/pub/e/3200)(Thursday, July 23, 2015) 
+[All-vs-All: Correlation Using Spark/Hadoop](http://www.oreilly.com/pub/e/3200)(Thursday, July 23, 2015) 
 
 ## Author Book Signing
  
