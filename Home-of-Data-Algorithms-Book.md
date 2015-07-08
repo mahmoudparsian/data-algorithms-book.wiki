@@ -2,6 +2,11 @@
 ## Welcome! 
 to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
+## Going to Production
+I am so excited to report that the "Data Algorithms" will be going to production this month!
+This mean that a HARD COPY will be available soon!
+
+ 
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
 
 ## Webcast 
