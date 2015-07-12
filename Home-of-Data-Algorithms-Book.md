@@ -38,6 +38,8 @@ org.dataalgorithms.<chapter-number>.mapreduce
 ## Posting New Content/Solution/Contribution
 If you want to post a solution to any chapter, please let me know and full credit will be given to you.
 
+[Follow @mahmoudparsian](https://twitter.com/mahmoudparsian)
+
 ````
 Thanks,
 best regards,
