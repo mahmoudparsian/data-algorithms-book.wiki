@@ -2,9 +2,12 @@
 ## Welcome! 
 to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
+[COPA using Spark #ApacheBigData, May 10, 2016](http://apachebigdata2016.sched.org/event/6M0Y/cancer-outlier-profile-analysis-using-spark-mahmoud-parsian-illumina-inc?iframe=no&w=i:100;&sidebar=yes&bg=no)
+===============================================
+
 ## Going to Production
-I am so excited to report that the "Data Algorithms" will be going to production this month!
-This mean that a HARD COPY will be available soon!
+I am so excited to report that the "Data Algorithms" published on July 2015!
+This mean that a HARD COPY is available soon!
 
  
 [Instructions (as BASH scripts)](https://github.com/mahmoudparsian/data-algorithms-book) are provided for building and running sample codes in Data Algorithms book.
