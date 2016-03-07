@@ -15,10 +15,8 @@ This mean that a HARD COPY is available soon!
 ## Webcast 
 [All-vs-All: Correlation Using Spark/Hadoop](http://www.oreilly.com/pub/e/3200)(Thursday, July 23, 2015) 
 
-## Author Book Signing
- 
-Author book signings for ("Data Algorithms") will be held in the O'Reilly booth on Thursday, Feb. 19, 2015.
-Complimentary copies of books will be provided for the first 25 attendees.
+## Author Book Signing at Strata+Hadoop World San Jose 
+Author book signings for ("Data Algorithms") will be held in the O'Reilly booth on Thursday, March 31, 2016 at 10:30am PST.  Complimentary copies of books will be provided for the first 25 attendees.
  
 ## Introduction
 All solutions (using Spark and Hadoop) in Data Algorithms book has been provided in Java. But I have a good news for Python programmers: [Kashif Rasul](https://github.com/kashif) has graciously volunteered to provide [solutions in Python](https://github.com/mahmoudparsian/data-algorithms-book/tree/master/src/python) programming language. 
