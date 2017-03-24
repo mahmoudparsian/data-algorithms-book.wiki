@@ -4,6 +4,16 @@ to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033
 
 [2nd Edition of Data Algorithms: coming out @ the End of 2017](https://github.com/mahmoudparsian/data-algorithms-book/blob/master/misc/data-algorithms-2nd-ed-cover.pdf)
 ======
+I have started working on the 2nd-Edition of "Data Algorithms" book. 
+Some of the topics and chapters, which I will include are:
+
+* PageRank Algorithm
+* Rank Product Algorithm
+* Feature-ization of K-Means
+* Graph Algorithms: motif finding
+* Social Recommendations using motif finding
+* FP-Growth Algorithms
+* ...
 
 [COPA using Spark #ApacheBigData, May 10, 2016](http://apachebigdata2016.sched.org/event/6M0Y/cancer-outlier-profile-analysis-using-spark-mahmoud-parsian-illumina-inc?iframe=no&w=i:100;&sidebar=yes&bg=no)
 =====
