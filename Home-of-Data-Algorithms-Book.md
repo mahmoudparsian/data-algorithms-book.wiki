@@ -3,9 +3,10 @@
 to the Home of [Data Algorithms book](http://shop.oreilly.com/product/0636920033950.do) wiki!
 
 [2nd Edition of Data Algorithms: coming out @ the End of 2017](https://github.com/mahmoudparsian/data-algorithms-book/blob/master/misc/data-algorithms-2nd-ed-cover.pdf)
+======
 
 [COPA using Spark #ApacheBigData, May 10, 2016](http://apachebigdata2016.sched.org/event/6M0Y/cancer-outlier-profile-analysis-using-spark-mahmoud-parsian-illumina-inc?iframe=no&w=i:100;&sidebar=yes&bg=no)
-===============================================
+=====
 
 ## Going to Production
 I am so excited to report that the "Data Algorithms" published on July 2015!
